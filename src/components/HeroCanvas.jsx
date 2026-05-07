@@ -7,7 +7,7 @@ function Stars() {
   const ref = useRef();
 
   const sphere = useMemo(() => {
-    return random.inSphere(new Float32Array(7000), { radius: 3 });
+    return random.inSphere(new Float32Array(7000 * 3), { radius: 3 });
   }, []);
 
   useFrame((state, delta) => {

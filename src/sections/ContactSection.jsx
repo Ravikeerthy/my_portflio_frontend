@@ -22,13 +22,16 @@ export default function ContactSection() {
     setLoading(true);
 
     try {
-      const res = await fetch("http://localhost:5000/api/contact", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
+      const res = await fetch(
+        "https://my-portfolio-backend-zxp5.onrender.com/api/contact",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(form),
         },
-        body: JSON.stringify(form),
-      });
+      );
 
       const data = await res.json();
 
@@ -68,8 +71,8 @@ export default function ContactSection() {
           </h2>
 
           <p className="mt-6 text-gray-400">
-            I’m open to frontend, full-stack, and MERN stack developer
-            opportunities.
+            Have a project idea, business requirement, or developer opportunity?
+            Send me a message and let’s connect.
           </p>
         </div>
 
