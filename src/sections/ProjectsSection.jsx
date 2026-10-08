@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
-import { FaGithub, FaExternalLinkAlt  } from "react-icons/fa";
-
+import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
 const projects = [
   {
@@ -29,6 +28,18 @@ const projects = [
     tech: ["React", "Node.js", "Express", "MongoDB", "Chart.js"],
     live: "https://expense-tracker-finance.netlify.app/",
     github: "https://github.com/Ravikeerthy/Finance-and-Expense-Tracker.git",
+  },
+  {
+    // id: 4,
+    title: "Hindi Tuition Center",
+    type: "Frontend Development",
+    description:
+      "A modern and responsive educational website built using React.js and Tailwind CSS. Features course information, tutor details, student reviews, and an admission enquiry section.",
+
+    tech: ["React.js", "JavaScript", "Tailwind CSS", "Vite"],
+
+    live: "https://srinith-hindi-course.netlify.app",
+    github: "https://github.com/Ravikeerthy/srinith-hindi-class.git",
   },
 ];
 
@@ -79,7 +90,7 @@ export default function ProjectsSection() {
                   href={project.live}
                   target="_blank"
                   className="text-purple-300 group-hover:text-purple-200 transition"
-                   title="Live Demo"
+                  title="Live Demo"
                 >
                   <FaExternalLinkAlt />
                 </a>
@@ -88,7 +99,7 @@ export default function ProjectsSection() {
                   href={project.github}
                   target="_blank"
                   className="text-gray-300 hover:text-white transition"
-                   title="Git link"
+                  title="Git link"
                 >
                   <FaGithub />
                 </a>
